@@ -16,3 +16,4 @@ EtherCard-main
 lwip-2.2.1
 /Ethernet_Port/STM32F0_LWIP/Src/*.bak
 /Ethernet_Port/Docs and Reference Codes/uIP/uip-master
+/Ethernet_Port/Docs and Reference Codes/Datasheet_and_reference_images/~$Transfer Rate Calculations.xlsx
